@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-26",
+  "updated": "2026-12-07",
   "apps": [
     {
       "id": "wh1kyu",
@@ -547,7 +547,9 @@
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.nihonshukentei3kyu",
       "sort": 550,
-      "iconUrl": "https://hajimeapplab.com/images/apps/nihonshukentei3kyu.png"
+      "iconUrl": "https://hajimeapplab.com/images/apps/nihonshukentei3kyu.png",
+      "series": "nihonshu",
+      "seriesLabel": "日本酒検定"
     },
     {
       "id": "shokuseikatsu3kyu",
@@ -581,6 +583,17 @@
       "androidPackage": "com.hajimeapplab.jinjakentei2kyu",
       "sort": 580,
       "iconUrl": "https://hajimeapplab.com/images/apps/jinjakentei2kyu.png"
+    },
+    {
+      "id": "nihonshukentei2kyu",
+      "name": "日本酒検定2級 一問一答",
+      "description": "一問一答で日本酒検定2級をマスター",
+      "series": "nihonshu",
+      "seriesLabel": "日本酒検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.nihonshukentei2kyu",
+      "sort": 590,
+      "iconUrl": "https://hajimeapplab.com/images/apps/nihonshukentei2kyu.png"
     }
   ]
 }
