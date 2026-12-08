@@ -633,6 +633,17 @@
       "androidPackage": "com.hajimeapplab.nihongokentei2kyu",
       "sort": 620,
       "iconUrl": "https://hajimeapplab.com/images/apps/nihongokentei2kyu.png"
+    },
+    {
+      "id": "keshohinkentei1kyu",
+      "name": "日本化粧品検定1級 一問一答",
+      "description": "一問一答で日本化粧品検定1級をマスター",
+      "series": "keshohin",
+      "seriesLabel": "日本化粧品検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.keshohinkentei1kyu",
+      "sort": 630,
+      "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkentei1kyu.png"
     }
   ]
 }
