@@ -644,6 +644,28 @@
       "androidPackage": "com.hajimeapplab.keshohinkentei1kyu",
       "sort": 630,
       "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkentei1kyu.png"
+    },
+    {
+      "id": "kanken6kyu",
+      "name": "漢字検定6級 一問一答",
+      "description": "一問一答で漢字検定6級をマスター",
+      "series": "kanken",
+      "seriesLabel": "漢字検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.kanken6kyu",
+      "sort": 640,
+      "iconUrl": "https://hajimeapplab.com/images/apps/kanken6kyu.png"
+    },
+    {
+      "id": "rekikennihonjun3kyu",
+      "name": "歴史能力検定準3級（日本史） 一問一答",
+      "description": "一問一答で歴史能力検定準3級（日本史）をマスター",
+      "series": "rekiken",
+      "seriesLabel": "歴史能力検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.rekikennihonjun3kyu",
+      "sort": 650,
+      "iconUrl": "https://hajimeapplab.com/images/apps/rekikennihonjun3kyu.png"
     }
   ]
 }
