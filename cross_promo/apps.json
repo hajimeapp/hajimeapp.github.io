@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "apps": [
     {
       "id": "wh1kyu",
@@ -115,7 +115,9 @@
       "appStoreId": "6784950185",
       "androidPackage": "com.hajimeapplab.tenmon1kyu",
       "sort": 110,
-      "iconUrl": "https://hajimeapplab.com/images/apps/tenmon1kyu.png"
+      "iconUrl": "https://hajimeapplab.com/images/apps/tenmon1kyu.png",
+      "series": "tenmon",
+      "seriesLabel": "天文宇宙検定"
     },
     {
       "id": "peteiyo",
@@ -594,6 +596,17 @@
       "androidPackage": "com.hajimeapplab.nihonshukentei2kyu",
       "sort": 590,
       "iconUrl": "https://hajimeapplab.com/images/apps/nihonshukentei2kyu.png"
+    },
+    {
+      "id": "tenmon2kyu",
+      "name": "天文宇宙検定2級 一問一答",
+      "description": "一問一答で天文宇宙検定2級をマスター",
+      "series": "tenmon",
+      "seriesLabel": "天文宇宙検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.tenmon2kyu",
+      "sort": 600,
+      "iconUrl": "https://hajimeapplab.com/images/apps/tenmon2kyu.png"
     }
   ]
 }
