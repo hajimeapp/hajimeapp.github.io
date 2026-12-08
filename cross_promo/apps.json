@@ -184,7 +184,9 @@
       "appStoreId": "6781310179",
       "androidPackage": "com.hajimeapplab.nihongokentei3",
       "sort": 180,
-      "iconUrl": "https://hajimeapplab.com/images/apps/nihongo3kyu.png"
+      "iconUrl": "https://hajimeapplab.com/images/apps/nihongo3kyu.png",
+      "series": "nihongo",
+      "seriesLabel": "日本語検定"
     },
     {
       "id": "shobootsu6",
@@ -620,6 +622,17 @@
       "androidPackage": "com.hajimeapplab.keshohinkenteijun2kyu",
       "sort": 610,
       "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkenteijun2kyu.png"
+    },
+    {
+      "id": "nihongokentei2kyu",
+      "name": "日本語検定2級 一問一答",
+      "description": "一問一答で日本語検定2級をマスター",
+      "series": "nihongo",
+      "seriesLabel": "日本語検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.nihongokentei2kyu",
+      "sort": 620,
+      "iconUrl": "https://hajimeapplab.com/images/apps/nihongokentei2kyu.png"
     }
   ]
 }
