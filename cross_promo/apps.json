@@ -540,7 +540,9 @@
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.keshohinkentei2kyu",
       "sort": 540,
-      "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkentei2kyu.png"
+      "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkentei2kyu.png",
+      "series": "keshohin",
+      "seriesLabel": "日本化粧品検定"
     },
     {
       "id": "nihonshukentei3kyu",
@@ -607,6 +609,17 @@
       "androidPackage": "com.hajimeapplab.tenmon2kyu",
       "sort": 600,
       "iconUrl": "https://hajimeapplab.com/images/apps/tenmon2kyu.png"
+    },
+    {
+      "id": "keshohinkenteijun2kyu",
+      "name": "日本化粧品検定準2級 一問一答",
+      "description": "一問一答で日本化粧品検定準2級をマスター",
+      "series": "keshohin",
+      "seriesLabel": "日本化粧品検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.keshohinkenteijun2kyu",
+      "sort": 610,
+      "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkenteijun2kyu.png"
     }
   ]
 }
