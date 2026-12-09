@@ -97,7 +97,9 @@
       "appStoreId": "6784968471",
       "androidPackage": "com.hajimeapplab.jokaku2kyu",
       "sort": 90,
-      "iconUrl": "https://hajimeapplab.com/images/apps/jokaku2kyu.png"
+      "iconUrl": "https://hajimeapplab.com/images/apps/jokaku2kyu.png",
+      "series": "jokaku",
+      "seriesLabel": "日本城郭検定"
     },
     {
       "id": "kyoryu",
@@ -358,7 +360,9 @@
       "appStoreId": "6795397929",
       "androidPackage": "com.hajimeapplab.jokaku3kyu",
       "sort": 360,
-      "iconUrl": "https://hajimeapplab.com/images/apps/jokaku3kyu.png"
+      "iconUrl": "https://hajimeapplab.com/images/apps/jokaku3kyu.png",
+      "series": "jokaku",
+      "seriesLabel": "日本城郭検定"
     },
     {
       "id": "mannerkentei3kyu",
@@ -690,6 +694,17 @@
       "androidPackage": "com.hajimeapplab.kyoryugakuchukyu",
       "sort": 670,
       "iconUrl": "https://hajimeapplab.com/images/apps/kyoryugakuchukyu.png"
+    },
+    {
+      "id": "jokakujun1kyu",
+      "name": "日本城郭検定準1級 一問一答",
+      "description": "一問一答で日本城郭検定準1級をマスター",
+      "series": "jokaku",
+      "seriesLabel": "日本城郭検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.jokakujun1kyu",
+      "sort": 680,
+      "iconUrl": "https://hajimeapplab.com/images/apps/jokakujun1kyu.png"
     }
   ]
 }
