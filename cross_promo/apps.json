@@ -705,6 +705,15 @@
       "androidPackage": "com.hajimeapplab.jokakujun1kyu",
       "sort": 680,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokakujun1kyu.png"
+    },
+    {
+      "id": "dskentei",
+      "name": "DS検定 リテラシーレベル 一問一答",
+      "description": "一問一答でDS検定リテラシーレベルをマスター",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.dskentei",
+      "sort": 690,
+      "iconUrl": "https://hajimeapplab.com/images/apps/dskentei.png"
     }
   ]
 }
