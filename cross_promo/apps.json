@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "apps": [
     {
       "id": "wh1kyu",
@@ -666,6 +666,17 @@
       "androidPackage": "com.hajimeapplab.rekikennihonjun3kyu",
       "sort": 650,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekikennihonjun3kyu.png"
+    },
+    {
+      "id": "rekiken4kyu",
+      "name": "歴史能力検定4級（歴史基本） 一問一答",
+      "description": "一問一答で歴史能力検定4級（歴史基本）をマスター",
+      "series": "rekiken",
+      "seriesLabel": "歴史能力検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.rekiken4kyu",
+      "sort": 660,
+      "iconUrl": "https://hajimeapplab.com/images/apps/rekiken4kyu.png"
     }
   ]
 }
