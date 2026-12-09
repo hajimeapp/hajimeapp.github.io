@@ -106,7 +106,9 @@
       "appStoreId": "6784962687",
       "androidPackage": "com.hajimeapplab.kyoryugakushokyu",
       "sort": 100,
-      "iconUrl": "https://hajimeapplab.com/images/apps/kyoryu.png"
+      "iconUrl": "https://hajimeapplab.com/images/apps/kyoryu.png",
+      "series": "kyoryugaku",
+      "seriesLabel": "恐竜学検定"
     },
     {
       "id": "tenmon1kyu",
@@ -677,6 +679,17 @@
       "androidPackage": "com.hajimeapplab.rekiken4kyu",
       "sort": 660,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekiken4kyu.png"
+    },
+    {
+      "id": "kyoryugakuchukyu",
+      "name": "恐竜学検定中級 一問一答",
+      "description": "一問一答で恐竜学検定中級をマスター",
+      "series": "kyoryugaku",
+      "seriesLabel": "恐竜学検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.kyoryugakuchukyu",
+      "sort": 670,
+      "iconUrl": "https://hajimeapplab.com/images/apps/kyoryugakuchukyu.png"
     }
   ]
 }
