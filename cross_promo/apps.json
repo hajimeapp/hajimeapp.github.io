@@ -714,6 +714,17 @@
       "androidPackage": "com.hajimeapplab.dskentei",
       "sort": 690,
       "iconUrl": "https://hajimeapplab.com/images/apps/dskentei.png"
+    },
+    {
+      "id": "tenmon3kyu",
+      "name": "天文宇宙検定3級 一問一答",
+      "description": "一問一答で天文宇宙検定3級をマスター",
+      "series": "tenmon",
+      "seriesLabel": "天文宇宙検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.tenmon3kyu",
+      "sort": 700,
+      "iconUrl": "https://hajimeapplab.com/images/apps/tenmon3kyu.png"
     }
   ]
 }
