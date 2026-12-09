@@ -725,6 +725,15 @@
       "androidPackage": "com.hajimeapplab.tenmon3kyu",
       "sort": 700,
       "iconUrl": "https://hajimeapplab.com/images/apps/tenmon3kyu.png"
+    },
+    {
+      "id": "bizmanner2kyu",
+      "name": "ビジネス実務マナー検定2級 一問一答",
+      "description": "一問一答でビジネス実務マナー検定2級をマスター",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.bizmanner2kyu",
+      "sort": 710,
+      "iconUrl": "https://hajimeapplab.com/images/apps/bizmanner2kyu.png"
     }
   ]
 }
