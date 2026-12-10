@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "apps": [
     {
       "id": "wh1kyu",
@@ -96,7 +96,7 @@
       "description": "一問一答で日本城郭検定2級対策",
       "appStoreId": "6784968471",
       "androidPackage": "com.hajimeapplab.jokaku2kyu",
-      "sort": 90,
+      "sort": 360,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokaku2kyu.png",
       "series": "jokaku",
       "seriesLabel": "日本城郭検定"
@@ -107,7 +107,7 @@
       "description": "一問一答で恐竜学検定初級対策",
       "appStoreId": "6784962687",
       "androidPackage": "com.hajimeapplab.kyoryugakushokyu",
-      "sort": 100,
+      "sort": 670,
       "iconUrl": "https://hajimeapplab.com/images/apps/kyoryu.png",
       "series": "kyoryugaku",
       "seriesLabel": "恐竜学検定"
@@ -169,7 +169,7 @@
       "seriesLabel": "販売士検定",
       "appStoreId": "6781713997",
       "androidPackage": "com.hajimeapplab.hanbaishi2kyu",
-      "sort": 160,
+      "sort": 340,
       "iconUrl": "https://hajimeapplab.com/images/apps/hanbaishi2kyu.png"
     },
     {
@@ -189,7 +189,7 @@
       "description": "一問一答で日本語検定3級対策",
       "appStoreId": "6781310179",
       "androidPackage": "com.hajimeapplab.nihongokentei3",
-      "sort": 180,
+      "sort": 620,
       "iconUrl": "https://hajimeapplab.com/images/apps/nihongo3kyu.png",
       "series": "nihongo",
       "seriesLabel": "日本語検定"
@@ -202,7 +202,7 @@
       "seriesLabel": "消防設備士",
       "appStoreId": "6781278935",
       "androidPackage": "com.hajimeapplab.shobootsu6",
-      "sort": 190,
+      "sort": 450,
       "iconUrl": "https://hajimeapplab.com/images/apps/shobootsu6.png"
     },
     {
@@ -213,7 +213,7 @@
       "seriesLabel": "ビジネス会計検定",
       "appStoreId": "6780249581",
       "androidPackage": "com.hajimeapplab.bizkaikei3kyu",
-      "sort": 200,
+      "sort": 320,
       "iconUrl": "https://hajimeapplab.com/images/apps/bizkaikei3kyu.png"
     },
     {
@@ -307,7 +307,7 @@
       "description": "一問一答で愛玩動物飼養管理士2級対策",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.aiganshiyoukanrishi2kyu",
-      "sort": 300,
+      "sort": 500,
       "iconUrl": "https://hajimeapplab.com/images/apps/aiganshiyoukanrishi2kyu.png",
       "series": "aigan",
       "seriesLabel": "愛玩動物飼養管理士"
@@ -320,7 +320,7 @@
       "seriesLabel": "ビジネス会計検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.bizkaikei1kyu",
-      "sort": 310,
+      "sort": 200,
       "iconUrl": "https://hajimeapplab.com/images/apps/bizkaikei1kyu.png"
     },
     {
@@ -331,7 +331,7 @@
       "seriesLabel": "ビジネス会計検定",
       "appStoreId": "6795399013",
       "androidPackage": "com.hajimeapplab.bizkaikei2kyu",
-      "sort": 320,
+      "sort": 310,
       "iconUrl": "https://hajimeapplab.com/images/apps/bizkaikei2kyu.png"
     },
     {
@@ -351,7 +351,7 @@
       "seriesLabel": "販売士検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.hanbaishi1kyu",
-      "sort": 340,
+      "sort": 160,
       "iconUrl": "https://hajimeapplab.com/images/apps/hanbaishi1kyu.png"
     },
     {
@@ -371,7 +371,7 @@
       "description": "一問一答で日本城郭検定3級対策",
       "appStoreId": "6795397929",
       "androidPackage": "com.hajimeapplab.jokaku3kyu",
-      "sort": 360,
+      "sort": 680,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokaku3kyu.png",
       "series": "jokaku",
       "seriesLabel": "日本城郭検定"
@@ -411,7 +411,7 @@
       "seriesLabel": "歴史能力検定",
       "appStoreId": "6792391409",
       "androidPackage": "com.hajimeapplab.rekikensekaishi1kyu",
-      "sort": 400,
+      "sort": 430,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekikensekaishi1kyu.png"
     },
     {
@@ -422,7 +422,7 @@
       "seriesLabel": "歴史能力検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.rekikensekaishi2kyu",
-      "sort": 410,
+      "sort": 440,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekikensekaishi2kyu.png"
     },
     {
@@ -433,7 +433,7 @@
       "seriesLabel": "歴史能力検定",
       "appStoreId": "6797898926",
       "androidPackage": "com.hajimeapplab.rekikensekaishi3kyu",
-      "sort": 420,
+      "sort": 650,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekikensekaishi3kyu.png"
     },
     {
@@ -444,7 +444,7 @@
       "seriesLabel": "歴史能力検定",
       "appStoreId": "6793736734",
       "androidPackage": "com.hajimeapplab.rekikennihon2kyu",
-      "sort": 430,
+      "sort": 400,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekikennihon2kyu.png"
     },
     {
@@ -455,7 +455,7 @@
       "seriesLabel": "歴史能力検定",
       "appStoreId": "6797803688",
       "androidPackage": "com.hajimeapplab.rekikennihon3kyu",
-      "sort": 440,
+      "sort": 410,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekikennihon3kyu.png"
     },
     {
@@ -466,7 +466,7 @@
       "seriesLabel": "消防設備士",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.shobokou4kyu",
-      "sort": 450,
+      "sort": 190,
       "iconUrl": "https://hajimeapplab.com/images/apps/shobokou4kyu.png"
     },
     {
@@ -517,7 +517,7 @@
       "seriesLabel": "愛玩動物飼養管理士",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.aiganshiyoukanrishi1kyu",
-      "sort": 500,
+      "sort": 300,
       "iconUrl": "https://hajimeapplab.com/images/apps/aiganshiyoukanrishi1kyu.png"
     },
     {
@@ -550,7 +550,7 @@
       "seriesLabel": "神社検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.jinjakentei3kyu",
-      "sort": 530,
+      "sort": 580,
       "iconUrl": "https://hajimeapplab.com/images/apps/jinjakentei3kyu.png"
     },
     {
@@ -559,7 +559,7 @@
       "description": "一問一答で日本化粧品検定2級をマスター",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.keshohinkentei2kyu",
-      "sort": 540,
+      "sort": 610,
       "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkentei2kyu.png",
       "series": "keshohin",
       "seriesLabel": "日本化粧品検定"
@@ -570,7 +570,7 @@
       "description": "一問一答で日本酒検定3級をマスター",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.nihonshukentei3kyu",
-      "sort": 550,
+      "sort": 590,
       "iconUrl": "https://hajimeapplab.com/images/apps/nihonshukentei3kyu.png",
       "series": "nihonshu",
       "seriesLabel": "日本酒検定"
@@ -605,7 +605,7 @@
       "seriesLabel": "神社検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.jinjakentei2kyu",
-      "sort": 580,
+      "sort": 530,
       "iconUrl": "https://hajimeapplab.com/images/apps/jinjakentei2kyu.png"
     },
     {
@@ -616,7 +616,7 @@
       "seriesLabel": "日本酒検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.nihonshukentei2kyu",
-      "sort": 590,
+      "sort": 550,
       "iconUrl": "https://hajimeapplab.com/images/apps/nihonshukentei2kyu.png"
     },
     {
@@ -638,7 +638,7 @@
       "seriesLabel": "日本化粧品検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.keshohinkenteijun2kyu",
-      "sort": 610,
+      "sort": 630,
       "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkenteijun2kyu.png"
     },
     {
@@ -649,7 +649,7 @@
       "seriesLabel": "日本語検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.nihongokentei2kyu",
-      "sort": 620,
+      "sort": 180,
       "iconUrl": "https://hajimeapplab.com/images/apps/nihongokentei2kyu.png"
     },
     {
@@ -660,7 +660,7 @@
       "seriesLabel": "日本化粧品検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.keshohinkentei1kyu",
-      "sort": 630,
+      "sort": 540,
       "iconUrl": "https://hajimeapplab.com/images/apps/keshohinkentei1kyu.png"
     },
     {
@@ -682,7 +682,7 @@
       "seriesLabel": "歴史能力検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.rekikennihonjun3kyu",
-      "sort": 650,
+      "sort": 420,
       "iconUrl": "https://hajimeapplab.com/images/apps/rekikennihonjun3kyu.png"
     },
     {
@@ -704,7 +704,7 @@
       "seriesLabel": "恐竜学検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.kyoryugakuchukyu",
-      "sort": 670,
+      "sort": 100,
       "iconUrl": "https://hajimeapplab.com/images/apps/kyoryugakuchukyu.png"
     },
     {
@@ -715,7 +715,7 @@
       "seriesLabel": "日本城郭検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.jokakujun1kyu",
-      "sort": 680,
+      "sort": 90,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokakujun1kyu.png"
     },
     {
