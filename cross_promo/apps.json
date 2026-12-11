@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "apps": [
     {
       "id": "wh1kyu",
@@ -746,6 +746,28 @@
       "androidPackage": "com.hajimeapplab.bizmanner2kyu",
       "sort": 710,
       "iconUrl": "https://hajimeapplab.com/images/apps/bizmanner2kyu.png"
+    },
+    {
+      "id": "tenmon4kyu",
+      "name": "天文宇宙検定4級 一問一答",
+      "description": "一問一答で天文宇宙検定4級をマスター",
+      "series": "tenmon",
+      "seriesLabel": "天文宇宙検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.tenmon4kyu",
+      "sort": 720,
+      "iconUrl": "https://hajimeapplab.com/images/apps/tenmon4kyu.png"
+    },
+    {
+      "id": "nihongokentei4kyu",
+      "name": "日本語検定4級 一問一答",
+      "description": "一問一答で日本語検定4級をマスター",
+      "series": "nihongo",
+      "seriesLabel": "日本語検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.nihongokentei4kyu",
+      "sort": 730,
+      "iconUrl": "https://hajimeapplab.com/images/apps/nihongokentei4kyu.png"
     }
   ]
 }
