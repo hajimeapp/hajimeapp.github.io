@@ -96,7 +96,7 @@
       "description": "一問一答で日本城郭検定2級対策",
       "appStoreId": "6784968471",
       "androidPackage": "com.hajimeapplab.jokaku2kyu",
-      "sort": 360,
+      "sort": 680,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokaku2kyu.png",
       "series": "jokaku",
       "seriesLabel": "日本城郭検定"
@@ -371,7 +371,7 @@
       "description": "一問一答で日本城郭検定3級対策",
       "appStoreId": "6795397929",
       "androidPackage": "com.hajimeapplab.jokaku3kyu",
-      "sort": 680,
+      "sort": 750,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokaku3kyu.png",
       "series": "jokaku",
       "seriesLabel": "日本城郭検定"
@@ -715,7 +715,7 @@
       "seriesLabel": "日本城郭検定",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.jokakujun1kyu",
-      "sort": 90,
+      "sort": 360,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokakujun1kyu.png"
     },
     {
@@ -779,6 +779,17 @@
       "androidPackage": "com.hajimeapplab.hishojun1kyu",
       "sort": 70,
       "iconUrl": "https://hajimeapplab.com/images/apps/hishojun1kyu.png"
+    },
+    {
+      "id": "jokaku1kyu",
+      "name": "日本城郭検定1級 一問一答",
+      "description": "一問一答で日本城郭検定1級をマスター",
+      "series": "jokaku",
+      "seriesLabel": "日本城郭検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.jokaku1kyu",
+      "sort": 90,
+      "iconUrl": "https://hajimeapplab.com/images/apps/jokaku1kyu.png"
     }
   ]
 }
