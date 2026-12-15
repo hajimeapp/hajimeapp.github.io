@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "apps": [
     {
       "id": "wh1kyu",
@@ -76,7 +76,7 @@
       "seriesLabel": "秘書検定",
       "appStoreId": "6779189503",
       "androidPackage": "com.hajimeapplab.hisho2kyu",
-      "sort": 70,
+      "sort": 80,
       "iconUrl": "https://hajimeapplab.com/images/apps/hisho2kyu.png"
     },
     {
@@ -87,7 +87,7 @@
       "seriesLabel": "秘書検定",
       "appStoreId": "6778831052",
       "androidPackage": "com.hajimeapplab.hisho3kyu",
-      "sort": 80,
+      "sort": 740,
       "iconUrl": "https://hajimeapplab.com/images/apps/hisho3kyu.png"
     },
     {
@@ -768,6 +768,17 @@
       "androidPackage": "com.hajimeapplab.nihongokentei4kyu",
       "sort": 730,
       "iconUrl": "https://hajimeapplab.com/images/apps/nihongokentei4kyu.png"
+    },
+    {
+      "id": "hishojun1kyu",
+      "name": "秘書検定準1級 一問一答",
+      "description": "一問一答で秘書検定準1級をマスター",
+      "series": "hisho",
+      "seriesLabel": "秘書検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.hishojun1kyu",
+      "sort": 70,
+      "iconUrl": "https://hajimeapplab.com/images/apps/hishojun1kyu.png"
     }
   ]
 }
