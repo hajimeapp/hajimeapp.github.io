@@ -340,8 +340,10 @@
       "description": "一問一答でビジネス実務法務検定3級をマスター",
       "appStoreId": "",
       "androidPackage": "com.hajimeapplab.bizihou3kyu",
-      "sort": 330,
-      "iconUrl": "https://hajimeapplab.com/images/apps/bizihou3kyu.png"
+      "sort": 760,
+      "iconUrl": "https://hajimeapplab.com/images/apps/bizihou3kyu.png",
+      "series": "bizihou",
+      "seriesLabel": "ビジネス実務法務検定"
     },
     {
       "id": "hanbaishi1kyu",
@@ -790,6 +792,17 @@
       "androidPackage": "com.hajimeapplab.jokaku1kyu",
       "sort": 90,
       "iconUrl": "https://hajimeapplab.com/images/apps/jokaku1kyu.png"
+    },
+    {
+      "id": "bizihou2kyu",
+      "name": "ビジネス実務法務検定2級 一問一答",
+      "description": "一問一答でビジネス実務法務検定2級をマスター",
+      "series": "bizihou",
+      "seriesLabel": "ビジネス実務法務検定",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.bizihou2kyu",
+      "sort": 330,
+      "iconUrl": "https://hajimeapplab.com/images/apps/bizihou2kyu.png"
     }
   ]
 }
