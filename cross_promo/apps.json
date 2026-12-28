@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-28",
   "apps": [
     {
       "id": "wh1kyu",
@@ -803,6 +803,15 @@
       "androidPackage": "com.hajimeapplab.bizihou2kyu",
       "sort": 330,
       "iconUrl": "https://hajimeapplab.com/images/apps/bizihou2kyu.png"
+    },
+    {
+      "id": "eiseikanri1kyu",
+      "name": "第一種衛生管理者 一問一答",
+      "description": "一問一答で衛生管理者第一種をマスター",
+      "appStoreId": "",
+      "androidPackage": "com.hajimeapplab.eiseikanri1kyu",
+      "sort": 770,
+      "iconUrl": "https://hajimeapplab.com/images/apps/eiseikanri1kyu.png"
     }
   ]
 }
